@@ -1,0 +1,7 @@
+{
+  "name": "Welvicha On",
+  "description": "Welvicha On: O melhor de Angola você encontra aqui. A premium streaming platform exclusively for Angolan content, featuring movies, series, cartoons, and soap operas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

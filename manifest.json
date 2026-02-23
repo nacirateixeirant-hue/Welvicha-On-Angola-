@@ -1,0 +1,25 @@
+
+{
+  "name": "Welvicha On",
+  "short_name": "Welvicha",
+  "description": "O melhor de Angola você encontra aqui. Streaming premium de conteúdo angolano.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0514",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "input_file_0.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "input_file_0.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
